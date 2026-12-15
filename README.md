@@ -124,10 +124,6 @@ The proposed architecture, experimental methodology, and evaluation framework ar
 
 This repository will contain the implementation, experimental configurations, evaluation scripts, datasets or dataset preparation utilities, and research documentation associated with RG3-D.
 
-## Citation
-
-A formal citation will be added when the research manuscript or publication becomes available.
-
 ---
 
 *RG3-D — Evaluating Retrieval-Augmented Generation beyond static document collections.*
